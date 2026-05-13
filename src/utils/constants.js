@@ -3,7 +3,7 @@ export const userRolesEnum={
     PROJECT_ADMIN:"ProjectAdmin",
     MEMBER:"Member",
 }
- export const AvilableUserRoles=Object.values(userRolesEnum);
+ export const AvailableUserRoles=Object.values(userRolesEnum);
 export const taskStatusEnum={
     TODO:"todo",
     IN_PROGRESS:"in_progress",
@@ -11,4 +11,4 @@ export const taskStatusEnum={
 
     
 }
-export const AvilableUserTaskStatus=Object.values(taskStatusEnum);
+export const AvailableUserTaskStatus=Object.values(taskStatusEnum);
